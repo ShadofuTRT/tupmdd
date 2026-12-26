@@ -1,0 +1,2 @@
+ninja: Entering directory `D:\Temp\tupmdd\AndroidMemoryLab\app\.cxx\Debug\954h3w5o\arm64-v8a'
+ninja: no work to do.

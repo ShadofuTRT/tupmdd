@@ -1,0 +1,4 @@
+g16.memorylab.test.app-androidTest-0 D:\Temp\tupmdd\AndroidMemoryLab\app\build\generated\res\resValues\androidTest\debug
+g16.memorylab.test.app-mergeDebugAndroidTestResources-1 D:\Temp\tupmdd\AndroidMemoryLab\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+g16.memorylab.test.app-mergeDebugAndroidTestResources-2 D:\Temp\tupmdd\AndroidMemoryLab\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+g16.memorylab.test.app-debugAndroidTest-3 D:\Temp\tupmdd\AndroidMemoryLab\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

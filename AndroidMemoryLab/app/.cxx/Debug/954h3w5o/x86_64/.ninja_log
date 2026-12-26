@@ -1,0 +1,9 @@
+# ninja log v5
+1	4172	8199161572408553	CMakeFiles/memorylab_native.dir/native_mem_lab.cpp.o	dc96667343d882ba
+4184	5415	8199161585068283	D:/Temp/tupmdd/AndroidMemoryLab/app/build/intermediates/cxx/Debug/954h3w5o/obj/x86_64/libmemorylab_native.so	d8369c75dccf98c
+16	3312	8199183830448752	CMakeFiles/memorylab_native.dir/native_mem_lab.cpp.o	dc96667343d882ba
+3314	4043	8199183837836593	D:/Temp/tupmdd/AndroidMemoryLab/app/build/intermediates/cxx/Debug/954h3w5o/obj/x86_64/libmemorylab_native.so	d8369c75dccf98c
+24	2992	8199200151465299	CMakeFiles/memorylab_native.dir/native_mem_lab.cpp.o	dc96667343d882ba
+2994	3505	8199200156788345	D:/Temp/tupmdd/AndroidMemoryLab/app/build/intermediates/cxx/Debug/954h3w5o/obj/x86_64/libmemorylab_native.so	d8369c75dccf98c
+43	6228	8199520298952061	CMakeFiles/memorylab_native.dir/native_mem_lab.cpp.o	dc96667343d882ba
+6229	7338	8199520310102729	D:/Temp/tupmdd/AndroidMemoryLab/app/build/intermediates/cxx/Debug/954h3w5o/obj/x86_64/libmemorylab_native.so	d8369c75dccf98c

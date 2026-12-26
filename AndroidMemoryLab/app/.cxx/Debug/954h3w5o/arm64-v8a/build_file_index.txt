@@ -1,0 +1,1 @@
+D:\Temp\tupmdd\AndroidMemoryLab\app\src\main\cpp\CMakeLists.txt

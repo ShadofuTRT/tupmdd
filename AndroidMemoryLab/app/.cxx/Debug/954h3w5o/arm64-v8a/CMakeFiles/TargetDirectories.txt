@@ -1,0 +1,3 @@
+D:/Temp/tupmdd/AndroidMemoryLab/app/.cxx/Debug/954h3w5o/arm64-v8a/CMakeFiles/memorylab_native.dir
+D:/Temp/tupmdd/AndroidMemoryLab/app/.cxx/Debug/954h3w5o/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Temp/tupmdd/AndroidMemoryLab/app/.cxx/Debug/954h3w5o/arm64-v8a/CMakeFiles/rebuild_cache.dir
